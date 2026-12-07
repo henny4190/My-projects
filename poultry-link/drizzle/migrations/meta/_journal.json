@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1790459839575,
+      "tag": "0000_auth_roles_onboarding",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1790509549904,
+      "tag": "0001_create_listings",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1790509819403,
+      "tag": "0002_listing_expiry",
+      "breakpoints": true
+    }
+  ]
+}
